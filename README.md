@@ -18,3 +18,9 @@
 
 ...
 
+
+
+\## Cara Menjalankan
+
+Saya menggunakan versi Python 3.13.2 pada project ini
+
